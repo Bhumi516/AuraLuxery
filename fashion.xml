@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="fashion.xsl"?>
+<!-- 
+  =========================================
+  FASHION TREND ARCHIVE - XML DATABASE
+  =========================================
+  This XML file acts as a local structured database storing the fashion digital assets, 
+  collections, designers, categories, historical timelines, and outfit cards.
+  It links directly to 'fashion.xsl' for real-time browser-side compiling into HTML.
+-->
+<archive>
+  <!-- Global Magazine Branding Information -->
+  <magazineInfo>
+    <title>AURA LUXERY</title>
+    <tagline>FUTURE OF FASHION ARCHIVE</tagline>
+    <volume>Volume VIII • Neo-Luxury</volume>
+    <date>May 2026</date>
+    <quote>“Fashion is not something that exists in dresses only. Fashion is in the sky, in the street, fashion has to do with ideas, the way we live, what is happening.”</quote>
+    <quoteAuthor>COCO CHANEL</quoteAuthor>
+  </magazineInfo>
+  
+  <!-- Trending Seasonal Collections -->
+  <collections>
+    <collection id="col-01" featured="true">
+      <name>Aetherial Neo-Couture</name>
+      <season>Spring / Summer</season>
+      <year>2026</year>
+      <category>Futuristic Luxury</category>
+      <designer>Iris Van Herpen</designer>
+      <description>Exploring the intersection of biotechnology, digital modeling, and fluid structural dynamics. Made of circular marine micro-plastics and 3D-printed gold filaments that ripple elegantly with body movement.</description>
+      <image>images/collection-1.jpg</image>
+    </collection>
+    
+    <collection id="col-02" featured="false">
+      <name>Liquid Chronos</name>
+      <season>Autumn / Winter</season>
+      <year>2026</year>
+      <category>Avant-Garde</category>
+      <designer>Alexander McQueen Studio</designer>
+      <description>A dramatic exploration of time, featuring draped metallic fabrics that simulate molten liquid metal, juxtaposed with rigid structured corset bases crafted in high-gloss gold leaf and obsidian glass.</description>
+      <image>images/collection-2.jpg</image>
+    </collection>
+    
+    <collection id="col-03" featured="true">
+      <name>Minimal Solace</name>
+      <season>Resort / Editorial</season>
+      <year>2026</year>
+      <category>Minimalist</category>
+      <designer>Phoebe Philo</designer>
+      <description>Understated elegance with a monochromatic beige and bone-white palette. Luxurious drapery, clean geometric lines, and a heavy focus on organic, carbon-negative silk cashmere and raw linen weave.</description>
+      <image>images/collection-3.jpg</image>
+    </collection>
+  </collections>
+
+  <!-- Luxury Fashion Designers Profiles -->
+  <designers>
+    <designer id="des-01">
+      <name>Yohji Yamamoto</name>
+      <specialty>Avant-Garde &amp; Deconstruction</specialty>
+      <famousCollection>Black Synthesis</famousCollection>
+      <bio>A master drapesman known for his rebellious avant-garde spirit and signature oversized monochromatic black tailoring that challenges traditional fashion silhouettes and gender barriers.</bio>
+      <image>images/designer-1.jpg</image>
+    </designer>
+    
+    <designer id="des-02">
+      <name>Iris Van Herpen</name>
+      <specialty>3D Printing &amp; Techno-Fashion</specialty>
+      <famousCollection>Aetherial Neo-Couture</famousCollection>
+      <bio>Pioneering the fusion of science, technology, and haute couture. Iris crafts intricate, organic sculptural garments that behave like liquid structures, skeletal forms, or moving kinetic installations.</bio>
+      <image>images/designer-2.jpg</image>
+    </designer>
+    
+    <designer id="des-03">
+      <name>Rick Owens</name>
+      <specialty>Glunge (Glamour + Grunge)</specialty>
+      <famousCollection>Tectonic Shadows</famousCollection>
+      <bio>The undisputed pioneer of dark romanticism. Owens combines structural architectural tailoring, heavy washed leathers, and post-apocalyptic silhouettes with refined, high-end luxury textiles.</bio>
+      <image>images/designer-3.jpg</image>
+    </designer>
+  </designers>
+
+  <!-- Core Fashion Categories -->
+  <categories>
+    <category id="cat-01">
+      <name>Streetwear</name>
+      <tagline>Cyberpunk &amp; Urban Utility</tagline>
+      <description>Heavy-duty matte hardware, oversized utility pockets, and technical waterproof textiles in dark tones combined with bright high-contrast neon accents.</description>
+      <icon>⚡</icon>
+      <image>images/category-streetwear.jpg</image>
+    </category>
+    
+    <category id="cat-02">
+      <name>Vintage</name>
+      <tagline>Romantic Retro &amp; Archives</tagline>
+      <description>Deconstructed Victorian lace, detailed corset bodices, and structural silhouettes from the 70s, 80s, and 90s reborn in sustainable organic textiles.</description>
+      <icon>⏳</icon>
+      <image>images/category-vintage.jpg</image>
+    </category>
+    
+    <category id="cat-03">
+      <name>Minimalist</name>
+      <tagline>The Art of Restraint</tagline>
+      <description>Monochromatic neutrals, perfect clean cuts, premium biological fibers, and a complete absence of loud branding or unnecessary hardware.</description>
+      <icon>▫️</icon>
+      <image>images/category-minimalist.jpg</image>
+    </category>
+    
+    <category id="cat-04">
+      <name>Luxury</name>
+      <tagline>Haute Couture &amp; Opulence</tagline>
+      <description>Ornate handcrafted embroidery, delicate metal wirework, rich velvet silks, and dramatic silhouettes designed to evoke power and classic elegance.</description>
+      <icon>⚜️</icon>
+      <image>images/category-luxury.jpg</image>
+    </category>
+    
+    <category id="cat-05">
+      <name>Ethnic</name>
+      <tagline>Heritage &amp; Handcraft</tagline>
+      <description>Modern adaptations of traditional handlooms, ancient woodblock printing, and local organic artisanal dyes blending into contemporary silhouettes.</description>
+      <icon>🌿</icon>
+      <image>images/category-ethnic.jpg</image>
+    </category>
+    
+    <category id="cat-06">
+      <name>Futuristic</name>
+      <tagline>Bionic &amp; Bio-luminescent</tagline>
+      <description>Garments integrated with flexible LED matrix fibers, biological mycelium leather, and reactive smart-textiles that shift colors based on heart rate.</description>
+      <icon>🧬</icon>
+      <image>images/category-futuristic.jpg</image>
+    </category>
+  </categories>
+
+  <!-- Fashion Evolution Timeline -->
+  <timeline>
+    <era id="time-01">
+      <decade>1990s</decade>
+      <title>Deconstruction &amp; Grunge Rebel</title>
+      <description>A complete rejection of 1980s flashiness. The rise of raw grunge, slip dresses, layered flannels, and the pioneering deconstructivism of Ann Demeulemeester and Maison Margiela.</description>
+      <keyTrend>Anti-fashion philosophy, black minimalist slip designs, and raw textures.</keyTrend>
+      <image>images/timeline-1990.jpg</image>
+    </era>
+    
+    <era id="time-02">
+      <decade>2000s</decade>
+      <title>Y2K Futurism &amp; Techno-Glitz</title>
+      <description>A highly stylized, optimistic era celebrating digital culture. Combining metallic fabrics, low-rise structures, rhinestone branding, and futuristic reflective shield glasses.</description>
+      <keyTrend>Chrome fabrics, tech hardware, cyber-inspired details.</keyTrend>
+      <image>images/timeline-y2k.jpg</image>
+    </era>
+    
+    <era id="time-03">
+      <decade>2010s</decade>
+      <title>Athleisure &amp; Streetwear Merger</title>
+      <description>High fashion officially merged with casual sportswear. Spearheaded by Virgil Abloh's Off-White and Demna Gvasalia's Vetements/Balenciaga, redefining runway luxury.</description>
+      <keyTrend>Oversized fits, luxury technical sneakers, and drop-shoulder silhouettes.</keyTrend>
+      <image>images/timeline-2010.jpg</image>
+    </era>
+    
+    <era id="time-04">
+      <decade>2020s</decade>
+      <title>Sustainable Eco-Futurism</title>
+      <description>A critical industry-wide paradigm shift focusing on carbon neutrality. Embracing circular designs, lab-grown mushroom leather, 3D printing, and digital wearables.</description>
+      <keyTrend>Bio-synthetics, circular recycling, and 3D-sculpted apparel.</keyTrend>
+      <image>images/timeline-2020.jpg</image>
+    </era>
+  </timeline>
+
+  <!-- Seasonal Dashboard Configurations (Metadata) -->
+  <seasons>
+    <season id="summer">
+      <name>Summer</name>
+      <icon>☀️</icon>
+      <title>Coastal Breeze Solstice</title>
+      <palette>Pastel Yellow, Warm Sand, Seafoam</palette>
+      <description>Airy spacing, breezy fabrics, and organic tailoring optimized for sunlit ease and coastal resort elegance.</description>
+      <trends>Linen tailored coordinates, deconstructed silk resort gowns, and gold-rimmed bone acetate shades.</trends>
+    </season>
+    <season id="winter">
+      <name>Winter</name>
+      <icon>❄️</icon>
+      <title>Midnight Frost Vogue</title>
+      <palette>Deep Obsidian, Frosted Silver, Navy</palette>
+      <description>Heavily layered tailoring, protective cyber-utilities, and rigid architectural silhouettes designed for dramatic presence.</description>
+      <trends>Frosted technical shield jackets, brushed cashmere duster coats, and chrome-buckled fasteners.</trends>
+    </season>
+    <season id="spring">
+      <name>Spring</name>
+      <icon>🌸</icon>
+      <title>Blossom Drift Elegance</title>
+      <palette>Blush Lavender, Petal Pink, Pearl Cream</palette>
+      <description>Soft drapes, lightweight silk textiles, and delicate organic textures celebrating renewal and asymmetry.</description>
+      <trends>Asymmetric draped silk gowns, cropped pastel tailored jackets, and organza flower appliques.</trends>
+    </season>
+    <season id="autumn">
+      <name>Autumn</name>
+      <icon>🍂</icon>
+      <title>Vintage Amber Harvest</title>
+      <palette>Roasted Chestnut, Terracotta, Ochre Gold</palette>
+      <description>Classic woolen trenches, soft vintage cable-knits, and rich, nostalgic textures inspired by traditional magazine layouts.</description>
+      <trends>Suede double-breasted trenches, chunky merino wool sweaters, and hand-painted golden silk scarves.</trends>
+    </season>
+    <season id="monsoon">
+      <name>Monsoon</name>
+      <icon>🌧️</icon>
+      <title>Cyber-Torrent Utility</title>
+      <palette>Wet Slate, Electric Neon, Acid Gray</palette>
+      <description>Waterproof cyber-textiles, reflective laser-taped lines, and neon accents built to thrive in dark, atmospheric climates.</description>
+      <trends>Laser-cut waterproof dusters, seam-taped neon zippers, and modular tech utility cargos.</trends>
+    </season>
+  </seasons>
+
+  <!-- Expanded Seasonal Outfits Dataset (3 Outfits Per Season) -->
+  <outfits>
+    <!-- Summer Outfits -->
+    <outfit season="Summer">
+      <name>Coastal Breeze Solstice</name>
+      <style>Minimalist Beachwear</style>
+      <description>A lightweight unlined beige linen shirt paired with pleated sand-colored shorts, bone acetate sunglasses, and raw organic leather woven sandals.</description>
+      <image>images/summer-fashion-1.jpg</image>
+      <colors>
+        <color>#ffffff</color>
+        <color>#eedcc2</color>
+        <color>#a5c4e0</color>
+      </colors>
+    </outfit>
+    <outfit season="Summer">
+      <name>Sun-Drenched Riviera Dress</name>
+      <style>Haute Bohemian Resort</style>
+      <description>A beautiful flowing tiered gown in organic cotton voile, features delicate pastel yellow silk-thread accents and an open geometric cross-back.</description>
+      <image>images/summer-fashion-2.jpg</image>
+      <colors>
+        <color>#f9eed2</color>
+        <color>#ffffff</color>
+        <color>#e2bc8a</color>
+      </colors>
+    </outfit>
+    <outfit season="Summer">
+      <name>Sorrento Terrazza Blazer</name>
+      <style>Casual Tailored Elite</style>
+      <description>A deconstructed double-breasted linen blazer in warm ivory, worn casually over a fine white organic mesh tee and cropped off-white trousers.</description>
+      <image>images/summer-fashion-3.jpg</image>
+      <colors>
+        <color>#f4ede2</color>
+        <color>#ffffff</color>
+        <color>#d6af65</color>
+      </colors>
+    </outfit>
+
+    <!-- Winter Outfits -->
+    <outfit season="Winter">
+      <name>Midnight Vogue Layer</name>
+      <style>Luxury Streetwear</style>
+      <description>An oversized charcoal wool duster coat layered heavily over a black high-neck hoodie with custom sterling silver drawstring tips and structured leather cargo pants.</description>
+      <image>images/winter-fashion-1.jpg</image>
+      <colors>
+        <color>#080808</color>
+        <color>#c2c2c2</color>
+        <color>#1b2d42</color>
+      </colors>
+    </outfit>
+    <outfit season="Winter">
+      <name>Glacier Shield Parka</name>
+      <style>Apres-Ski Couture</style>
+      <description>A glossy metallic silver down parka featuring removable storm hoods, high-loft insulation, and structured black technical webbing utilities.</description>
+      <image>images/winter-fashion-2.jpg</image>
+      <colors>
+        <color>#e0e7f9</color>
+        <color>#ffffff</color>
+        <color>#243c5b</color>
+      </colors>
+    </outfit>
+    <outfit season="Winter">
+      <name>Chrono Leather Duster</name>
+      <style>Cyberpunk Avant-Garde</style>
+      <description>A tailored floor-length washed black leather coat integrated with asymmetric silver closures, high-collar snaps, and raw-cut hem finishings.</description>
+      <image>images/winter-fashion-3.jpg</image>
+      <colors>
+        <color>#0a0d14</color>
+        <color>#9bb0c7</color>
+        <color>#121212</color>
+      </colors>
+    </outfit>
+
+    <!-- Spring Outfits -->
+    <outfit season="Spring">
+      <name>Blossom Drift Silk Dress</name>
+      <style>Romantic Haute Couture</style>
+      <description>An asymmetric draped gown in lavender silk georgette, embedded with hand-applied blush organza flower petals that float and flutter with each step.</description>
+      <image>images/spring-fashion-1.jpg</image>
+      <colors>
+        <color>#e5adca</color>
+        <color>#faf0f5</color>
+        <color>#ebccd2</color>
+      </colors>
+    </outfit>
+    <outfit season="Spring">
+      <name>Chic Petal Tailored Trench</name>
+      <style>Pastel Modern Tailoring</style>
+      <description>A cropped spring blazer in heavy pastel blush crepe, layered beautifully over high-waisted wide-leg trousers and a floral silk georgette scarf.</description>
+      <image>images/spring-fashion-2.jpg</image>
+      <colors>
+        <color>#f3d8e5</color>
+        <color>#ffffff</color>
+        <color>#9c7c8e</color>
+      </colors>
+    </outfit>
+    <outfit season="Spring">
+      <name>Lavender Solitude Kimono</name>
+      <style>Minimalist Lounge Elite</style>
+      <description>An understated wrap robe in premium unbleached ivory silk linen with floating lavender brush-stroke details, raw edges, and dramatic kimono sleeves.</description>
+      <image>images/spring-fashion-3.jpg</image>
+      <colors>
+        <color>#faf0f5</color>
+        <color>#eed3dc</color>
+        <color>#caa3be</color>
+      </colors>
+    </outfit>
+
+    <!-- Autumn Outfits -->
+    <outfit season="Autumn">
+      <name>Vintage Suede Trench</name>
+      <style>Vintage Editorial Classic</style>
+      <description>A heavy double-breasted trench coat in roasted chestnut suede, styled with a hand-painted gold silk ascot and high-shaft antique leather boots.</description>
+      <image>images/autumn-fashion-1.jpg</image>
+      <colors>
+        <color>#140e0a</color>
+        <color>#d6751e</color>
+        <color>#be9886</color>
+      </colors>
+    </outfit>
+    <outfit season="Autumn">
+      <name>Amber Harvest Knit</name>
+      <style>Cozy Editorial Layering</style>
+      <description>An oversized heavy-gauge merino wool sweater in warm terracotta, paired elegantly with a pleated sand-beige satin midi skirt and matching gold jewelry.</description>
+      <image>images/autumn-fashion-2.jpg</image>
+      <colors>
+        <color>#351b12</color>
+        <color>#f9ede2</color>
+        <color>#caa965</color>
+      </colors>
+    </outfit>
+    <outfit season="Autumn">
+      <name>Gilded Forest Overcoat</name>
+      <style>Classic Editorial Tailoring</style>
+      <description>A single-breasted heavyweight wool overcoat in deep hazelnut brown, featuring gold-embossed statement buttons and structural padded shoulders.</description>
+      <image>images/autumn-fashion-3.jpg</image>
+      <colors>
+        <color>#241510</color>
+        <color>#be9886</color>
+        <color>#ffffff</color>
+      </colors>
+    </outfit>
+
+    <!-- Monsoon Outfits -->
+    <outfit season="Monsoon">
+      <name>Neon Torrent Raincoat</name>
+      <style>Cyber-Utility Techwear</style>
+      <description>A matte dark slate raincoat in technical waterproof fabric, detailed with fluorescent neon cyan heat-sealed seams and rapid magnetic buckles.</description>
+      <image>images/monsoon-fashion-1.jpg</image>
+      <colors>
+        <color>#080a11</color>
+        <color>#00ffcc</color>
+        <color>#4c5b70</color>
+      </colors>
+    </outfit>
+    <outfit season="Monsoon">
+      <name>Wet Slate Cyber Duster</name>
+      <style>Futuristic Rainwear</style>
+      <description>A water-repellent micro-fiber oversized duster coat in deep charcoal gray, featuring laser-perforated storm ventilation flaps and modular cargo attachments.</description>
+      <image>images/monsoon-fashion-2.jpg</image>
+      <colors>
+        <color>#111622</color>
+        <color>#7f8c9d</color>
+        <color>#1d2432</color>
+      </colors>
+    </outfit>
+    <outfit season="Monsoon">
+      <name>Chrome Umbra Techsuit</name>
+      <style>Techwear Performance Shell</style>
+      <description>A high-performance technical shell jacket paired with loose grid-pattern cargo trousers, reinforced water-resistant closures, and neon teal details.</description>
+      <image>images/monsoon-fashion-3.jpg</image>
+      <colors>
+        <color>#080a11</color>
+        <color>#00ffcc</color>
+        <color>#121622</color>
+      </colors>
+    </outfit>
+  </outfits>
+</archive>
